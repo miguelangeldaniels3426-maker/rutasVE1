@@ -1,0 +1,6 @@
+{
+  "name": "RutasVE",
+  "description": "Viajes compartidos interurbanos en Venezuela. Conecta con conductores verificados, visualiza la ruta y reserva tu asiento con pago seguro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
